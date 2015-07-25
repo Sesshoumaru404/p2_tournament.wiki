@@ -1,10 +1,7 @@
-
 ##Functions
 >**Note:** To test or use functions in terminal first import tournament.py before attempting to call any of these functions by entering `import tournament`.
 
 >**Note:** All functions need to be proceeded by `tournament.` e.g. `tournament.playerStandings()`
-
->**Note:** The *tournament* argument should a single string if you wanna two word connect with _ example: `test_tournament`.
 
 **deleteMatches()**
 Remove all the match records from the database.
@@ -18,15 +15,21 @@ Remove all the player records that belong a chosen tournament from the database.
 Remove a tournament and all the player records from the database.
 contestants
 
+Args:
+- Tournament: The tournament name which is a none required argument. Should be a single string.
+  - two word example *Fake_Tournment*
+
 **countPlayers()**:
 Returns the number of players currently registered.
 
 
 **registerPlayer(name, tournament=None)**
 Adds a player to the tournament database. The database assigns a unique serial id number for the player.
+
 Args:
 - Name: The player's full name.
-- Tournament: The tournament name which is a none required argument. Should be a single string, two word example *Fake_Tournment*
+- Tournament: The tournament name which is a none required argument. Should be a single string.
+  - two word example *Fake_Tournment*
 
 
 **playerStandings(tournament=None)**
